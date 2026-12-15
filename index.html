@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vicky | Senior RPA Developer &amp; Technical Lead</title>
+<meta name="claude:search" content="Personal portfolio of Vickiramathithyan (Vicky), a senior RPA developer and technical lead in Chennai. A single scrolling page with a live bot-run animation, skills, experience timeline, filterable automation projects, leadership, lifecycle stepper and contact form. Teal-black theme with saffron accent and a light mode toggle.">
+<meta name="description" content="Vicky, Senior RPA Developer and Technical Lead from Chennai. 7 years in IT, 5.5 years in UiPath and intelligent automation, 50+ automations delivered.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a1a1f;--bg2:#0f2429;--fg:#eef3ef;--mut:#9db3b0;--line:#21404a;--ac:#ffb938;--acfg:#1a1200;--ok:#6fe3b0;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{--bg:#f4f7f5;--bg2:#e6eeeb;--fg:#0c2127;--mut:#4b6666;--line:#c3d3cf;--ac:#b86e00;--acfg:#fff;--ok:#0a7a52;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark}}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.65 Figtree,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,sans-serif;line-height:1.05;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,5vw,3.4rem);font-weight:800;margin-bottom:1rem}
+h3{font-size:1.25rem;font-weight:500}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:96px 0}
+.sub{color:var(--mut);max-width:58ch}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--fg);font:600 15px Figtree,sans-serif;cursor:pointer;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--ac);color:var(--acfg);border-color:var(--ac)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font:800 1.4rem "Bricolage Grotesque",sans-serif;text-decoration:none;margin-right:auto}
+.logo i{color:var(--ac);font-style:normal}
+.links{display:flex;gap:20px}.links a{text-decoration:none;color:var(--mut);font-size:15px}.links a:hover{color:var(--fg)}
+#menu{display:none}
+.ib{width:40px;height:40px;padding:0;justify-content:center}
+.hero{padding:72px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(3rem,8.5vw,6.4rem);font-weight:800}
+.hero .t{font:500 1.15rem "Bricolage Grotesque",sans-serif;color:var(--ac);margin:18px 0 14px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+.hl{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--mut);font-size:15px;padding:0;list-style:none;margin:0}
+.hl b{color:var(--fg)}
+.run{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:18px;font:500 14px/1.5 ui-monospace,Menlo,monospace}
+.run .top{display:flex;align-items:center;gap:10px;margin-bottom:12px;font-family:Figtree,sans-serif;color:var(--mut)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--ok);animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.avatar{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid var(--ac);margin-left:auto;margin-top:-6px}
+.nodes{display:flex;flex-direction:column;gap:0}
+.nd{display:flex;align-items:center;gap:12px;padding:9px 12px;border-radius:10px;border:1px solid transparent;color:var(--mut);transition:.3s}
+.nd.on{border-color:var(--line);color:var(--fg);background:color-mix(in srgb,var(--ac) 10%,transparent)}
+.nd.done{color:var(--ok)}
+.nd span:first-child{width:18px;text-align:center}
+.nd em{margin-left:auto;font-style:normal;font-size:12px;color:var(--mut)}
+.bar{height:6px;border-radius:9px;background:var(--line);margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .6s}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);border-block:1px solid var(--line)}
+.st{padding:28px 18px;border-right:1px solid var(--line)}.st:last-child{border:0}
+.st b{display:block;font:800 clamp(2rem,4vw,3rem)/1 "Bricolage Grotesque",sans-serif;color:var(--ac)}
+.st span{color:var(--mut);font-size:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.hob{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:22px}
+.hob div{border:1px solid var(--line);border-radius:14px;padding:14px;transition:border-color .2s}
+.hob div:hover{border-color:var(--ac)}
+.hob b{display:block;font-size:1.6rem}.hob small{color:var(--mut)}
+.grp{border-top:1px solid var(--line);padding:26px 0;display:grid;grid-template-columns:240px 1fr;gap:24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:6px 14px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);font-size:14.5px}
+.tl{border-left:2px solid var(--line);padding-left:30px;margin-left:6px;position:relative}
+.tl::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--ac)}
+.tl .d{color:var(--ac);font-weight:600;margin-bottom:4px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:24px}
+ul.l{padding-left:1.1em;margin:10px 0}ul.l li{margin-bottom:6px;color:var(--mut)}ul.l li::marker{color:var(--ac)}
+.fl{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.fl button{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--fg);font:500 14px Figtree,sans-serif;cursor:pointer}
+.fl button[aria-pressed=true]{background:var(--ac);color:var(--acfg);border-color:var(--ac)}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card h3{margin:6px 0 10px}.card .k{color:var(--ac);font-size:13px;font-weight:600}
+.card dt{font-weight:600;font-size:13px;color:var(--mut);margin-top:10px}.card dd{margin:2px 0 0;font-size:15px}
+.card[hidden]{display:none}
+.lead{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.lead>div{border-top:3px solid var(--ac);padding-top:16px}
+.lc{position:relative}
+.lc .rail{position:absolute;left:0;right:0;top:19px;height:3px;background:var(--line)}
+.lc .rail i{display:block;height:100%;width:0;background:var(--ac);transition:width 1.6s ease}
+.lc.in .rail i{width:100%}
+.steps{position:relative;display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
+.steps button{background:none;border:0;color:var(--mut);font:500 13px/1.3 Figtree,sans-serif;cursor:pointer;text-align:center;padding:0 2px}
+.steps button span{display:grid;place-items:center;width:40px;height:40px;margin:0 auto 10px;border-radius:50%;background:var(--bg);border:2px solid var(--line);font-weight:700;color:var(--fg)}
+.steps button[aria-selected=true]{color:var(--fg)}
+.steps button[aria-selected=true] span{background:var(--ac);color:var(--acfg);border-color:var(--ac)}
+#sd{margin-top:28px;min-height:90px;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:20px 24px}
+.ph{border:1.5px dashed var(--line);border-radius:14px;padding:18px;color:var(--mut)}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:24px 0}
+form{display:grid;gap:12px}
+input,textarea{width:100%;padding:13px 15px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--fg);font:inherit}
+.ph2{opacity:.7}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:15px}
+#top{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));opacity:0;pointer-events:none;transition:.2s;z-index:40}
+#top.s{opacity:1;pointer-events:auto}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,40px);background:var(--fg);color:var(--bg);padding:12px 20px;border-radius:12px;opacity:0;transition:.25s;z-index:80;max-width:90vw}
+#toast.s{opacity:1;transform:translate(-50%,0)}
+#pre{position:fixed;inset:0;background:var(--bg);display:grid;place-items:center;z-index:100;transition:opacity .5s}
+#pre.h{opacity:0;pointer-events:none}
+#pre div{font:800 2.4rem "Bricolage Grotesque",sans-serif;animation:pulse 1s infinite}
+.rv{opacity:0;transition:opacity .6s}.rv.in{opacity:1}
+@media (max-width:860px){
+.links{display:none;position:absolute;top:64px;left:0;right:0;background:var(--bg);flex-direction:column;padding:16px 22px;border-bottom:1px solid var(--line)}
+.links.o{display:flex}#menu{display:inline-flex}
+.hero .wrap,.two,.cols,.lead,.grp{grid-template-columns:1fr}
+.stats{grid-template-columns:1fr 1fr}.st{border-bottom:1px solid var(--line)}
+.steps{grid-template-columns:repeat(4,1fr);row-gap:18px}.lc .rail{display:none}
+section{padding:68px 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1}}
+</style>
+</head>
+<body>
+<div id="pre"><div>VICKY</div></div>
+<nav><div class="wrap">
+<a class="logo" href="#home">VICKY<i>.</i></a>
+<div class="links" id="links"><a href="#home">Home</a><a href="#about">About Me</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#leadership">Leadership</a><a href="#contact">Contact</a></div>
+<button class="btn ib" id="theme" aria-label="Switch light or dark theme">◐</button>
+<a class="btn p resume" href="#contact">Download Resume</a>
+<button class="btn ib" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<header class="hero" id="home"><div class="wrap">
+<div>
+<p style="color:var(--mut);margin-bottom:8px">Hello, I’m Vicky 👋</p>
+<h1>Vickiramathithyan</h1>
+<div class="t">Senior RPA Developer | Technical Lead</div>
+<p class="sub">Building intelligent automation solutions that simplify complex business processes.</p>
+<div class="cta"><a class="btn p" href="#projects">Explore My Work</a><a class="btn resume" href="#contact">Download Resume</a><a class="btn" href="#contact">Contact Me</a></div>
+<ul class="hl"><li><b>7</b> years IT</li><li><b>5.5</b> years RPA</li><li><b>50+</b> automation deliveries</li><li><b>Team</b> leadership</li></ul>
+</div>
+<div class="run" aria-label="Animated illustration of an automation run">
+<div class="top"><span class="dot"></span>Process running<img class="avatar" src="data:image/jpeg;base64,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" alt="Portrait of Vickiramathithyan" width="96" height="96"></div>
+<div class="nodes" id="nodes"></div>
+<div class="bar"><i id="pb"></i></div>
+<div style="font:12px Figtree,sans-serif;color:var(--mut);margin-top:10px">Sample illustration of a typical automation run.</div>
+</div>
+</div></header>
+
+<div class="wrap"><div class="stats rv" id="stats"></div></div>
+
+<section id="about"><div class="wrap two">
+<div><h2>A Little About Me</h2>
+<p>I’m an experienced RPA professional from Chennai with 7 years of total IT experience, including 5.5 years specializing in automation, particularly UiPath.</p>
+<p>I have worked at Guidehouse as a Senior RPA Developer and Technical Lead, managing the complete automation lifecycle: requirement gathering and client discussions, solution design, development, deployment, and production support.</p>
+<p>Throughout my career, I have delivered more than 50 end-to-end automation solutions across various business domains.</p></div>
+<div><p style="margin-top:.6rem">Beyond development, I lead a 3-member RPA development team, providing technical guidance, conducting code reviews, resolving technical challenges, and ensuring timely project delivery. I also manage team coordination, including attendance and leave approvals, balancing technical leadership with people management.</p>
+<p>My passion is to explore emerging automation technologies, improve business efficiency, and build scalable intelligent automation solutions.</p>
+<h3 style="margin-top:28px">Beyond the Code</h3>
+<p class="sub" style="margin-top:6px">Outside work, I enjoy playing chess, badminton, and cricket, watching movies, and going on long drives, especially night drives.</p>
+<div class="hob" id="hob"></div></div>
+</div></section>
+
+<section id="skills" style="background:var(--bg2)"><div class="wrap">
+<h2>Technical Skills</h2><p class="sub">Grouped by what I use them for.</p>
+<div id="sk" style="margin-top:28px"></div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<div class="tl rv">
+<div class="d" id="dates">Aug 2022 – Present</div>
+<h3>Senior RPA Developer &amp; Technical Lead, Guidehouse</h3>
+<div class="sub">Chennai, India</div>
+<div class="cols">
+<div><b>Responsibilities</b><ul class="l">
+<li>Manage the complete automation lifecycle</li><li>Gather requirements and hold client discussions</li><li>Design scalable automation solutions</li><li>Develop and deploy enterprise-level UiPath automations</li><li>Provide production support and troubleshoot issues</li><li>Lead a 3-member RPA development team</li><li>Guide the team and resolve development challenges</li><li>Run peer code reviews and maintain coding standards</li><li>Monitor progress and ensure timely delivery</li><li>Handle attendance, leave approvals, and coordination</li></ul></div>
+<div><b>Key achievements</b><ul class="l">
+<li>Delivered 50+ end-to-end automation solutions across my career</li><li>Built Excel, PDF, Email, Web, Windows, API, and Document Understanding automations</li><li>Contributed to enterprise automation initiatives</li><li>Balanced technical delivery with team leadership and people management</li></ul></div>
+</div></div>
+</div></section>
+
+<section id="projects" style="background:var(--bg2)"><div class="wrap">
+<h2>Automation Projects</h2>
+<p class="sub">Anonymized descriptions with no client data or screenshots. Impact is described qualitatively until you add verified figures.</p>
+<div class="fl" id="fl" role="group" aria-label="Filter projects"></div>
+<div class="pg" id="pg"></div>
+</div></section>
+
+<section id="leadership"><div class="wrap">
+<h2>Beyond Development: Leading People and Delivering Results</h2>
+<p class="sub">I lead a 3-member RPA development team.</p>
+<div class="lead" style="margin-top:34px">
+<div><h3>Technical Leadership</h3><ul class="l"><li>Technical guidance and mentoring</li><li>Code reviews and coding standards</li><li>Solution design and technical decisions</li><li>Troubleshooting complex automation issues</li></ul></div>
+<div><h3>Project Delivery</h3><ul class="l"><li>Task allocation and progress tracking</li><li>Monitoring delivery timelines</li><li>Ensuring quality and reliability</li><li>Supporting production releases</li></ul></div>
+<div><h3>People Management</h3><ul class="l"><li>Attendance management</li><li>Leave approvals</li><li>Team coordination</li><li>Supporting team members</li></ul></div>
+</div></div></section>
+
+<section style="background:var(--bg2)"><div class="wrap">
+<h2>How I Run an Automation Project</h2><p class="sub">Select a stage to see what happens in it.</p>
+<div class="lc rv" id="lc" style="margin-top:34px"><div class="rail"><i></i></div><div class="steps" id="steps" role="tablist"></div></div>
+<div id="sd" aria-live="polite"></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Certifications and Learning</h2>
+<div class="certs">
+<div class="ph"><b>Automation Anywhere 360 Essential</b><br>[ADD CREDENTIAL DETAILS]</div>
+<div class="ph"><b>Automation Anywhere 360 Advanced</b><br>[ADD CREDENTIAL DETAILS]</div>
+<div class="ph"><b>UiPath certifications</b><br>[TO BE ADDED]</div>
+<div class="ph"><b>Power Platform</b><br>Learning in progress</div>
+<div class="ph"><b>AI and agentic automation</b><br>Learning in progress</div>
+</div>
+<p class="sub">Technology never stands still, and neither do I. I continuously explore emerging technologies, AI-driven automation, and agentic solutions to stay ahead in the automation industry.</p>
+</div></section>
+
+<section id="contact" style="background:var(--bg2)"><div class="wrap two">
+<div><h2>Let’s Connect and Build Something Great!</h2>
+<p>I’m always interested in connecting with technology professionals, discussing automation opportunities, and exploring new career challenges.</p>
+<p><b>Location:</b> Chennai, Tamil Nadu, India</p>
+<div id="cl"></div></div>
+<form id="cf" novalidate>
+<input name="n" placeholder="Name" aria-label="Name" required>
+<input name="e" type="email" placeholder="Email" aria-label="Email" required>
+<input name="s" placeholder="Subject" aria-label="Subject" required>
+<textarea name="m" rows="5" placeholder="Message" aria-label="Message" required></textarea>
+<button class="btn p" type="submit" style="justify-self:start">Send Message</button>
+</form></div></section>
+
+<footer><div class="wrap">Designed with passion by Vicky | Senior RPA Developer &amp; Technical Lead</div></footer>
+<button class="btn ib" id="top" aria-label="Back to top">↑</button>
+<div id="toast" role="status"></div>
+
+<script>
+/* ===== EDIT YOUR DETAILS HERE ===== */
+const CFG={
+ email:"vickiramathithyan@gmail.com",
+ linkedin:"https://www.linkedin.com/in/vickiramathithyan-kaliyamurthy-a64072103/",
+ github:"https://github.com/vickyuipath02-prog",
+ resume:"https://drive.google.com/uc?export=download&id=1MFcBeAhCRqVN1T0r0CBKf-hLA_18vPCO",
+ dates:"Aug 2022 – Present"
+};
+const SKILLS={
+ "UiPath":["UiPath Studio","UiPath Orchestrator","REFramework","Queues and Assets","Document Understanding","Intelligent Document Processing","Action Center","API Automation","UI and Web Automation","Excel Automation","PDF Automation","Email Automation","Windows Application Automation","Exception Handling","Production Support"],
+ "Other RPA tools":["Automation Anywhere 360","Blue Prism","Microsoft Power Automate Desktop"],
+ "Automation and integration":["REST APIs","SOAP APIs","JSON","HTTP Requests","SQL","Database Integration","Web Services","Excel and DataTables","LINQ","Regular Expressions"],
+ "Intelligent automation":["Document Understanding","OCR","AI-powered Document Processing","AI and Agentic Automation concepts","Human-in-the-Loop workflows"]};
+const PROJ=[
+["Excel","Excel Automation","Large Excel workloads handled by hand: processing, validation, reporting.","Automated data processing, validation rules, and report generation.","UiPath, Excel, DataTables, LINQ","Less manual effort and fewer data errors."],
+["PDF","PDF and Document Automation","Information locked inside PDFs and documents.","Automated PDF processing, extraction, validation, and document generation.","UiPath, PDF activities, Regex","Faster, more consistent document handling."],
+["Email","Email Automation","High-volume inbox work and repeated notifications.","Automated email handling, attachment processing, and Outlook workflows.","UiPath, Outlook, Orchestrator","Timely responses with less repetitive work."],
+["Web","Web-Based Automation","Repetitive tasks in browser-based business portals.","Automated data extraction, form submissions, and portal activities.","UiPath, Web automation, REFramework","Reliable portal work without manual re-keying."],
+["Windows","Windows Application Automation","Business processes that live in desktop applications.","Automated desktop apps with dependable UI automation techniques.","UiPath, UI Automation, Exception handling","Stable automation of systems with no API."],
+["API","API Integration","Disconnected systems needing data exchange.","Built automations on REST APIs, HTTP requests, and JSON processing.","UiPath, REST, JSON, HTTP","Faster, cleaner integration between applications."],
+["Document Understanding","Intelligent Document Processing","Unstructured documents needing classification and review.","Document Understanding flows for classification, extraction, validation, and human-in-the-loop review.","UiPath Document Understanding, Action Center, OCR","Higher straight-through processing with human review where needed."]];
+const LIFE=[
+["Requirement Gathering","Meet stakeholders, capture the business need, and agree on scope and success criteria."],
+["Process Analysis","Map the current process, find exceptions and automation candidates, and confirm feasibility."],
+["Solution Design","Define architecture, reusable components, error handling, and the technical approach."],
+["Development","Build the automation on UiPath standards and REFramework, with peer code review."],
+["Testing and Validation","Test normal and exception paths and validate results with the business."],
+["Deployment","Release through Orchestrator with queues, assets, and schedules configured."],
+["Production Support","Monitor runs, resolve incidents, and keep the automation stable."],
+["Continuous Improvement","Review results, tune performance, and extend the automation as needs change."]];
+const HOB=[["♟️","Chess","Strategic thinking and problem-solving"],["🏸","Badminton","Fitness and energy"],["🏏","Cricket","Teamwork and passion"],["🎬","Movies","Entertainment and storytelling"],["🚗","Night Drives","Exploring roads and peaceful journeys"]];
+const STATS=[[7,"+","Years total IT experience"],[5.5,"+","Years automation experience"],[50,"+","End-to-end automations"],[3,"","Team members led"],["Multiple","","Enterprise automation projects"]];
+/* ================================== */
+const $=s=>document.querySelector(s);
+const toast=t=>{const e=$("#toast");e.textContent=t;e.classList.add("s");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("s"),3200)};
+const ph=v=>!v||v.startsWith("[");
+
+/* theme */
+const root=document.documentElement;
+let th="dark";try{th=localStorage.getItem("theme")||"dark"}catch(e){}
+root.dataset.theme=th;
+$("#theme").onclick=()=>{th=root.dataset.theme==="dark"?"light":"dark";root.dataset.theme=th;try{localStorage.setItem("theme",th)}catch(e){}};
+
+/* nav */
+$("#menu").onclick=e=>{const o=$("#links").classList.toggle("o");e.currentTarget.setAttribute("aria-expanded",o)};
+$("#links").onclick=e=>{if(e.target.tagName==="A")$("#links").classList.remove("o")};
+$("#top").onclick=()=>scrollTo({top:0});
+addEventListener("scroll",()=>$("#top").classList.toggle("s",scrollY>600),{passive:true});
+addEventListener("load",()=>setTimeout(()=>$("#pre").classList.add("h"),500));
+
+/* resume */
+document.querySelectorAll(".resume").forEach(a=>a.onclick=e=>{
+ if(CFG.resume){a.href=CFG.resume;a.target="_blank";a.rel="noopener";return}
+ e.preventDefault();toast("Add your resume link to CFG.resume to enable this download.")});
+
+/* hero run animation */
+const N=[["📥","Read queue items"],["📄","Extract document data"],["🔗","Call API"],["✅","Validate and post"],["📧","Send summary"]];
+$("#nodes").innerHTML=N.map((n,i)=>`<div class="nd"><span>${n[0]}</span>${n[1]}<em></em></div>`).join("");
+let step=0;const nd=[...document.querySelectorAll(".nd")];
+function tick(){nd.forEach((n,i)=>{n.className="nd"+(i<step?" done":i===step?" on":"");n.querySelector("em").textContent=i<step?"done":i===step?"running":""});
+ $("#pb").style.width=Math.min(100,step/N.length*100)+"%";step=(step+1)%(N.length+1)}
+tick();setInterval(tick,1300);
+
+/* stats */
+$("#stats").innerHTML=STATS.map(s=>`<div class="st"><b data-v="${s[0]}" data-s="${s[1]}">${s[0]===+s[0]?0:s[0]}</b><span>${s[2]}</span></div>`).join("");
+let counted=false;
+const so=new IntersectionObserver(es=>{if(!es[0].isIntersecting||counted)return;counted=true;
+ document.querySelectorAll("[data-v]").forEach(b=>{const v=+b.dataset.v;if(!v)return;const t0=performance.now();
+  (function f(t){const p=Math.min(1,(t-t0)/1400),x=v*(1-Math.pow(1-p,3));b.textContent=(v%1?x.toFixed(1):Math.round(x))+b.dataset.s;if(p<1)requestAnimationFrame(f)})(t0)})},{threshold:.4});
+so.observe($("#stats"));
+document.querySelectorAll(".rv").forEach(el=>new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){el.classList.add("in");o.disconnect()}},{threshold:.15}).observe(el));
+
+/* hobbies, skills */
+$("#hob").innerHTML=HOB.map(h=>`<div><b>${h[0]}</b>${h[1]}<br><small>${h[2]}</small></div>`).join("");
+$("#sk").innerHTML=Object.entries(SKILLS).map(([k,v])=>`<div class="grp"><h3>${k}</h3><div class="chips">${v.map(x=>`<span class="chip">${x}</span>`).join("")}</div></div>`).join("");
+$("#dates").textContent=CFG.dates;
+
+/* projects */
+const cats=["All Projects",...PROJ.map(p=>p[0])];
+$("#fl").innerHTML=cats.map((c,i)=>`<button aria-pressed="${i===0}" data-c="${c}">${c}</button>`).join("");
+$("#pg").innerHTML=PROJ.map(p=>`<article class="card" data-c="${p[0]}"><div class="k">${p[0]}</div><h3>${p[1]}</h3><dl><dt>Business challenge</dt><dd>${p[2]}</dd><dt>Automation solution</dt><dd>${p[3]}</dd><dt>Technologies</dt><dd>${p[4]}</dd><dt>Business impact</dt><dd>${p[5]}</dd></dl></article>`).join("");
+$("#fl").onclick=e=>{const b=e.target.closest("button");if(!b)return;
+ document.querySelectorAll("#fl button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+ document.querySelectorAll("#pg .card").forEach(c=>c.hidden=!(b.dataset.c==="All Projects"||c.dataset.c===b.dataset.c))};
+
+/* lifecycle */
+$("#steps").innerHTML=LIFE.map((s,i)=>`<button role="tab" aria-selected="${i===0}" data-i="${i}"><span>${i+1}</span>${s[0]}</button>`).join("");
+function showStep(i){document.querySelectorAll("#steps button").forEach((b,j)=>b.setAttribute("aria-selected",i===j));
+ $("#sd").innerHTML=`<h3>${LIFE[i][0]}</h3><p style="margin:8px 0 0;color:var(--mut)">${LIFE[i][1]}</p>`}
+$("#steps").onclick=e=>{const b=e.target.closest("button");if(b)showStep(+b.dataset.i)};
+document.querySelectorAll("#steps button").forEach(b=>b.onmouseenter=()=>showStep(+b.dataset.i));
+showStep(0);
+
+/* contact */
+const L=[["Email",CFG.email,"mailto:"+CFG.email,"[ADD EMAIL ADDRESS]"],["LinkedIn",CFG.linkedin,CFG.linkedin,"[ADD LINKEDIN PROFILE]"],["GitHub",CFG.github,CFG.github,"[ADD GITHUB PROFILE]"]];
+$("#cl").innerHTML=L.map(l=>`<p><b>${l[0]}:</b> `+(l[1]?`<a href="${l[2]}" ${l[0]==="Email"?"":'target="_blank" rel="noopener"'}>${l[1]}</a>`:`<span class="ph2">${l[3]}</span>`)+"</p>").join("");
+$("#cf").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),g=k=>(f.get(k)||"").toString().trim();
+ if(!g("n")||!g("s")||!g("m")||!/^\S+@\S+\.\S+$/.test(g("e")))return toast("Fill in all fields with a valid email.");
+ if(ph(CFG.email))return toast("Add your email to CFG.email so messages can reach you.");
+ location.href=`mailto:${CFG.email}?subject=${encodeURIComponent(g("s"))}&body=${encodeURIComponent(g("m")+"\n\nFrom: "+g("n")+" ("+g("e")+")")}`;
+ toast("Opening your email app to send the message.")};
+</script>
+</body>
+</html>
